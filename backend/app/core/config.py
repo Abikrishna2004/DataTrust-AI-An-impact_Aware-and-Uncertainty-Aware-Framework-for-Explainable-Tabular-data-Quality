@@ -75,9 +75,11 @@ class Settings(BaseSettings):
         if self.DATABASE_URL:
             url = self.DATABASE_URL.strip()
             if url.startswith("postgres://"):
-                return url.replace("postgres://", "postgresql+asyncpg://", 1)
-            if url.startswith("postgresql://"):
-                return url.replace("postgresql://", "postgresql+asyncpg://", 1)
+                url = url.replace("postgres://", "postgresql+asyncpg://", 1)
+            elif url.startswith("postgresql://"):
+                url = url.replace("postgresql://", "postgresql+asyncpg://", 1)
+            if "+asyncpg" in url and "sslmode=" in url:
+                url = url.replace("sslmode=", "ssl=")
             return url
         return (
             f"postgresql+asyncpg://{self.POSTGRES_USER}:{self.POSTGRES_PASSWORD}@"
@@ -90,7 +92,10 @@ class Settings(BaseSettings):
         """Construct synchronous database URI for Alembic migrations and sync helpers."""
         uri = self.SQLALCHEMY_DATABASE_URI
         if "+asyncpg" in uri:
-            return uri.replace("+asyncpg", "", 1)
+            uri = uri.replace("+asyncpg", "", 1)
+            if "ssl=" in uri and "sslmode=" not in uri:
+                uri = uri.replace("ssl=", "sslmode=")
+            return uri
         if "+aiosqlite" in uri:
             return uri.replace("+aiosqlite", "", 1)
         return uri

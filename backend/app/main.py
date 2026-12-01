@@ -1,7 +1,8 @@
 from collections.abc import AsyncGenerator
 from contextlib import asynccontextmanager
-from fastapi import FastAPI
+from fastapi import FastAPI, Request
 from fastapi.middleware.cors import CORSMiddleware
+from fastapi.responses import JSONResponse
 from app.api.v1 import api_router
 from app.api.v1.endpoints import analyses, auth, datasets, health, issues
 from app.core.config import settings
@@ -55,6 +56,12 @@ app.include_router(auth.router, prefix="/auth", tags=["auth"])
 app.include_router(datasets.router, prefix="/datasets", tags=["datasets"])
 app.include_router(analyses.router, prefix="/analyses", tags=["analyses"])
 app.include_router(issues.router, prefix="/issues", tags=["issues"])
+
+
+@app.exception_handler(Exception)
+async def unhandled_exception_handler(request: Request, exc: Exception) -> JSONResponse:
+    """Return JSON 500 inside ExceptionMiddleware so CORSMiddleware headers are preserved."""
+    return JSONResponse(status_code=500, content={"detail": "Internal server error"})
 
 
 @app.get("/", include_in_schema=False)
