@@ -5,19 +5,15 @@ from sqlalchemy.orm import Session, sessionmaker
 from app.core.config import settings
 
 # Determine sync database URI for migrations and sync operations
-if "sqlite" in settings.SQLALCHEMY_DATABASE_URI:
-    sync_database_uri = settings.SQLALCHEMY_DATABASE_URI.replace("+aiosqlite", "")
-else:
-    sync_database_uri = (
-        f"postgresql://{settings.POSTGRES_USER}:{settings.POSTGRES_PASSWORD}@"
-        f"{settings.POSTGRES_SERVER}:{settings.POSTGRES_PORT}/{settings.POSTGRES_DB}"
-    )
+sync_database_uri = settings.SYNC_DATABASE_URI
+_is_sqlite = "sqlite" in settings.SQLALCHEMY_DATABASE_URI
 
 # Async Engine for application runtime
 try:
     async_engine = create_async_engine(
         settings.SQLALCHEMY_DATABASE_URI,
         echo=settings.DEBUG,
+        pool_pre_ping=not _is_sqlite,
         future=True,
     )
     AsyncSessionLocal = async_sessionmaker(
@@ -36,6 +32,7 @@ try:
     sync_engine = create_engine(
         sync_database_uri,
         echo=settings.DEBUG,
+        pool_pre_ping=not _is_sqlite,
         future=True,
     )
     SessionLocal = sessionmaker(

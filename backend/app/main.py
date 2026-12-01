@@ -3,7 +3,7 @@ from contextlib import asynccontextmanager
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from app.api.v1 import api_router
-from app.api.v1.endpoints import analyses, auth, datasets, issues
+from app.api.v1.endpoints import analyses, auth, datasets, health, issues
 from app.core.config import settings
 from app.core.logging import setup_logging
 from app.core.middleware import RequestIDMiddleware
@@ -37,10 +37,10 @@ app = FastAPI(
 app.add_middleware(RequestIDMiddleware)
 
 # CORS Middleware
-if settings.BACKEND_CORS_ORIGINS:
+if settings.EFFECTIVE_CORS_ORIGINS:
     app.add_middleware(
         CORSMiddleware,
-        allow_origins=settings.BACKEND_CORS_ORIGINS,
+        allow_origins=settings.EFFECTIVE_CORS_ORIGINS,
         allow_credentials=True,
         allow_methods=["*"],
         allow_headers=["*"],
@@ -50,6 +50,7 @@ if settings.BACKEND_CORS_ORIGINS:
 app.include_router(api_router, prefix=settings.API_V1_STR)
 
 # Direct root-level mounts requested for convenience
+app.include_router(health.router, tags=["health"])
 app.include_router(auth.router, prefix="/auth", tags=["auth"])
 app.include_router(datasets.router, prefix="/datasets", tags=["datasets"])
 app.include_router(analyses.router, prefix="/analyses", tags=["analyses"])

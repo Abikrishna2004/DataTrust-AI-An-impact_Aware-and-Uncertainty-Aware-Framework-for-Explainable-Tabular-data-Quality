@@ -19,16 +19,18 @@ target_metadata = Base.metadata
 
 
 def get_url() -> str:
+    env_url = os.getenv("DATABASE_URL")
+    if env_url:
+        url = env_url.strip()
+        if url.startswith("postgres://"):
+            url = url.replace("postgres://", "postgresql://", 1)
+        return url.replace("postgresql+asyncpg://", "postgresql://", 1)
+    if settings.DATABASE_URL:
+        return settings.SYNC_DATABASE_URI
     url = config.get_main_option("sqlalchemy.url")
     if url:
         return url
-    env_url = os.getenv("DATABASE_URL")
-    if env_url:
-        return env_url.replace("postgresql+asyncpg://", "postgresql://")
-    return (
-        f"postgresql://{settings.POSTGRES_USER}:{settings.POSTGRES_PASSWORD}@"
-        f"{settings.POSTGRES_SERVER}:{settings.POSTGRES_PORT}/{settings.POSTGRES_DB}"
-    )
+    return settings.SYNC_DATABASE_URI
 
 
 def run_migrations_offline() -> None:
