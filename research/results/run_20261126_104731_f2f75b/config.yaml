@@ -1,0 +1,26 @@
+name: "demo_synthetic_retail_benchmark"
+description: "Evaluation run on synthetic retail transactions at 10% error injection"
+seed: 42
+
+dataset:
+  type: "synthetic_retail"
+  n_rows: 500
+
+error_injection:
+  enabled: true
+  error_rate: 0.10
+  error_types:
+    - "missing_value"
+    - "category_inconsistency"
+    - "format_violation"
+    - "numerical_anomaly"
+    - "logical_violation"
+
+split:
+  train_ratio: 0.60
+  val_ratio: 0.20
+  test_ratio: 0.20
+
+evaluation:
+  k_values: [5, 10, 25]
+  calibration_bins: 10

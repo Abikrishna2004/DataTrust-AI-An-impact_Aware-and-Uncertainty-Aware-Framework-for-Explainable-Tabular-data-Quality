@@ -1,0 +1,401 @@
+row_index,column_name,error_type,original_value,injected_value
+69,Quantity,numerical_anomaly,24,207
+436,Quantity,format_violation,2,$2
+65,Country,category_inconsistency,United Kingdom,united kingdom
+490,UnitPrice,missing_value,7.78,
+373,UnitPrice,numerical_anomaly,1.62,-7.7
+8,CustomerID,missing_value,17922,
+219,InvoiceDate,format_violation,2026-01-03 17:19:00,03/01/2026
+26,Quantity,missing_value,36,
+24,InvoiceDate,missing_value,2026-01-01 13:45:00,
+100,Quantity,numerical_anomaly,2,-164
+479,InvoiceDate,missing_value,2026-01-06 02:56:00,
+143,Description,category_inconsistency,CREAM CUPID HEARTS COAT HANGER,CREAM CUPID HEARTS COAT HANGER
+435,Description,category_inconsistency,SET 7 BABUSHKA NESTING BOXES,SeT 7 BABUSHKA NESTING BOXES
+148,StockCode,category_inconsistency,84029G,84
+58,Country,category_inconsistency,Spain,Span
+74,Description,missing_value,HOT WATER BOTTLE I AM SO CLEAN,
+177,StockCode,missing_value,84029G,
+448,CustomerID,numerical_anomaly,12474,30126
+212,Country,category_inconsistency,Netherlands,Netherlads
+317,InvoiceDate,missing_value,2026-01-04 15:31:00,
+25,UnitPrice,missing_value,7.68,
+485,Country,category_inconsistency,United Kingdom,United Kingjom
+266,Quantity,logical_violation,4,-4
+156,Country,category_inconsistency,Switzerland,SWitzerland
+287,Quantity,format_violation,36,$36
+153,Description,category_inconsistency,WHITE METAL LANTERN,WHTIE METAL LANTERN
+489,CustomerID,numerical_anomaly,17678,31234
+308,InvoiceNo,category_inconsistency,536438,53643x
+18,UnitPrice,missing_value,3.92,
+108,UnitPrice,format_violation,2.75,$2.75
+247,Description,missing_value,SET 7 BABUSHKA NESTING BOXES,
+307,InvoiceNo,missing_value,536438,
+483,StockCode,category_inconsistency,84879,48879
+276,InvoiceDate,format_violation,2026-01-04 06:33:00,04/01/2026
+125,CustomerID,numerical_anomaly,14029,24728
+392,Country,missing_value,United Kingdom,
+449,InvoiceDate,format_violation,2026-01-05 20:49:00,05/01/2026
+248,Quantity,missing_value,4,
+22,Quantity,missing_value,24,
+13,UnitPrice,missing_value,2.57,
+384,CustomerID,logical_violation,16770,-16770
+131,Country,category_inconsistency,Germany,Geruany
+39,Description,category_inconsistency,CREAM CUPID HEARTS COAT HANGER,CREAM CUPID HEARTa COAT HANGER
+227,CustomerID,missing_value,15515,
+70,Country,category_inconsistency,United Kingdom,UNITED KINGDOM
+109,Country,category_inconsistency,United Kingdom,United Kingdom
+278,CustomerID,missing_value,18078,
+176,Quantity,format_violation,3,$3
+492,InvoiceNo,missing_value,536480,
+406,StockCode,missing_value,84406B,
+116,StockCode,category_inconsistency,22960,2960
+322,Description,missing_value,HAND WARMER UNION JACK,
+422,Quantity,missing_value,48,
+286,InvoiceDate,missing_value,2026-01-04 10:08:00,
+187,CustomerID,missing_value,17955,
+472,CustomerID,logical_violation,16116,-16116
+75,UnitPrice,numerical_anomaly,4.18,-11.28
+248,InvoiceDate,format_violation,2026-01-04 01:04:00,04/01/2026
+1,CustomerID,logical_violation,13528,-13528
+157,UnitPrice,format_violation,1.43,$1.43
+404,CustomerID,numerical_anomaly,12818,-1199
+414,CustomerID,logical_violation,17570,-17570
+1,InvoiceNo,category_inconsistency,536365,563365
+111,StockCode,category_inconsistency,84029G,84029d
+393,InvoiceDate,missing_value,2026-01-05 10:25:00,
+443,Country,category_inconsistency,Switzerland,Siwtzerland
+180,InvoiceDate,missing_value,2026-01-03 08:58:00,
+49,StockCode,category_inconsistency,84406B,p4406B
+197,CustomerID,format_violation,14735,$14735
+357,Description,category_inconsistency,HAND WARMER UNION JACK,HAN WARMER UNION JACK
+67,Description,category_inconsistency,WHITE HANGING HEART T-LIGHT HOLDER,WH
+100,Country,category_inconsistency,United Kingdom,Unoted Kingdom
+426,CustomerID,format_violation,15515,$15515
+99,CustomerID,logical_violation,14902,-14902
+442,Quantity,numerical_anomaly,48,177
+226,Country,category_inconsistency,Germany,Gremany
+291,StockCode,missing_value,22752,
+330,Country,missing_value,Germany,
+178,InvoiceNo,category_inconsistency,536406,536406
+294,Country,category_inconsistency,United Kingdom,United Kingdou
+415,StockCode,missing_value,22632,
+98,Quantity,missing_value,3,
+249,InvoiceNo,category_inconsistency,536423,536v23
+139,InvoiceDate,missing_value,2026-01-02 22:05:00,
+165,InvoiceNo,missing_value,536404,
+457,InvoiceNo,category_inconsistency,536472,536472
+194,InvoiceNo,category_inconsistency,536413,536c13
+57,Country,category_inconsistency,Spain,SpaIn
+314,Quantity,format_violation,2,$2
+286,Country,category_inconsistency,United Kingdom,United Knigdom
+20,CustomerID,logical_violation,15263,-15263
+357,CustomerID,logical_violation,15436,-15436
+51,CustomerID,missing_value,14777,
+4,StockCode,category_inconsistency,22749,22749
+23,InvoiceNo,category_inconsistency,536369,53s369
+377,CustomerID,missing_value,12810,
+412,UnitPrice,numerical_anomaly,2.86,21.98
+244,InvoiceNo,category_inconsistency,536422,53642
+468,UnitPrice,missing_value,1.41,
+202,UnitPrice,format_violation,3.45,$3.45
+155,Description,category_inconsistency,HAND WARMER UNION JACK,hand warmer union jack
+443,UnitPrice,format_violation,2.14,$2.14
+90,StockCode,category_inconsistency,22633,22
+146,CustomerID,missing_value,15436,
+83,CustomerID,missing_value,15436,
+416,Quantity,format_violation,2,$2
+218,Description,category_inconsistency,HOT WATER BOTTLE I AM SO CLEAN,hot water bottle i am so clean
+303,InvoiceNo,missing_value,536437,
+194,InvoiceDate,missing_value,2026-01-03 13:30:00,
+358,Description,category_inconsistency,HOT WATER BOTTLE I AM SO CLEAN,HOT WATER BOTTLE I aM SO CLEAN
+442,InvoiceNo,missing_value,536468,
+218,InvoiceNo,category_inconsistency,536417,53641q
+483,Quantity,missing_value,36,
+89,CustomerID,missing_value,17955,
+372,Quantity,numerical_anomaly,2,-181
+491,Description,category_inconsistency,SET 7 BABUSHKA NESTING BOXES,SET 7 ABBUSHKA NESTING BOXES
+252,InvoiceDate,format_violation,2026-01-04 01:51:00,04/01/2026
+326,Description,missing_value,POPPY'S PLAYHOUSE BEDROOM,
+203,Description,category_inconsistency,CREAM CUPID HEARTS COAT HANGER,CR
+303,StockCode,category_inconsistency,22633,2633
+381,UnitPrice,missing_value,3.28,
+375,Country,category_inconsistency,United Kingdom,UN
+74,Country,missing_value,United Kingdom,
+218,Quantity,logical_violation,6,-6
+293,Country,missing_value,United Kingdom,
+178,UnitPrice,logical_violation,1.85,-1.85
+139,Description,category_inconsistency,CREAM CUPID HEARTS COAT HANGER,CREAM CUPID HEARTS CoAT HANGER
+50,Description,missing_value,SET 7 BABUSHKA NESTING BOXES,
+61,Description,missing_value,WHITE HANGING HEART T-LIGHT HOLDER,
+312,Quantity,numerical_anomaly,6,-146
+125,Quantity,missing_value,6,
+264,Description,missing_value,HAND WARMER RED POLKADOT,
+435,InvoiceDate,format_violation,2026-01-05 17:28:00,05/01/2026
+234,CustomerID,missing_value,17955,
+309,StockCode,category_inconsistency,22752,22752
+33,CustomerID,missing_value,13528,
+292,UnitPrice,missing_value,4.04,
+399,CustomerID,format_violation,17922,$17922
+130,InvoiceDate,missing_value,2026-01-02 20:47:00,
+349,StockCode,category_inconsistency,22633,22633
+299,InvoiceNo,category_inconsistency,536436,536x36
+433,CustomerID,format_violation,17734,$17734
+479,UnitPrice,logical_violation,3.47,-3.47
+294,CustomerID,format_violation,14391,$14391
+291,CustomerID,missing_value,14391,
+2,StockCode,missing_value,22633,
+456,CustomerID,missing_value,15788,
+264,UnitPrice,logical_violation,1.92,-1.92
+28,UnitPrice,missing_value,2.49,
+139,UnitPrice,logical_violation,2.72,-2.72
+161,InvoiceDate,format_violation,2026-01-03 03:17:00,03/01/2026
+61,Country,category_inconsistency,United Kingdom,United KingdoM
+57,UnitPrice,format_violation,1.89,$1.89
+362,Country,category_inconsistency,Germany,GeRmany
+195,Quantity,format_violation,36,$36
+319,StockCode,category_inconsistency,84029G,84029G
+39,CustomerID,numerical_anomaly,16899,31402
+306,UnitPrice,missing_value,2.19,
+306,InvoiceDate,missing_value,2026-01-04 13:56:00,
+186,Quantity,logical_violation,2,-2
+446,InvoiceDate,format_violation,2026-01-05 19:26:00,05/01/2026
+161,StockCode,category_inconsistency,85123A,85213A
+439,CustomerID,missing_value,15788,
+424,StockCode,category_inconsistency,84029G,84029G
+279,StockCode,missing_value,22960,
+82,StockCode,missing_value,84406B,
+132,InvoiceNo,category_inconsistency,536397,53637
+399,Description,category_inconsistency,HOT WATER BOTTLE I AM SO CLEAN,HOT WATER BTOTLE I AM SO CLEAN
+486,CustomerID,missing_value,16461,
+207,CustomerID,missing_value,17395,
+166,Description,category_inconsistency,CREAM CUPID HEARTS COAT HANGER,CREAM CUPID HEARTS COAT HANnER
+147,Description,category_inconsistency,ASSORTED COLOUR BIRD ORNAMENT,ASSORTED COLOUR BIRD ORAMENT
+269,UnitPrice,missing_value,7.62,
+37,Description,category_inconsistency,POPPY'S PLAYHOUSE BEDROOM,POPPY'S PLAYHOUSE vEDROOM
+11,UnitPrice,logical_violation,1.89,-1.89
+300,InvoiceDate,format_violation,2026-01-04 13:17:00,04/01/2026
+443,InvoiceDate,missing_value,2026-01-05 17:45:00,
+196,Country,category_inconsistency,United Kingdom,United Kingdtm
+360,CustomerID,logical_violation,12818,-12818
+224,StockCode,category_inconsistency,22633,2j633
+2,Country,missing_value,United Kingdom,
+418,CustomerID,missing_value,17678,
+452,Country,category_inconsistency,Switzerland,switzerland
+216,Quantity,logical_violation,1,-1
+135,InvoiceDate,missing_value,2026-01-02 22:05:00,
+498,Country,missing_value,United Kingdom,
+333,StockCode,category_inconsistency,84029E,84029e
+297,Description,category_inconsistency,GLASS STAR FROSTED T-LIGHT HOLDER,GLASS STAR FROSTED T-LIGHT HOLDER
+159,InvoiceNo,category_inconsistency,536403,36403
+38,StockCode,category_inconsistency,22745,2745
+362,CustomerID,numerical_anomaly,12818,2626
+345,StockCode,missing_value,84879,
+74,CustomerID,numerical_anomaly,16461,6594
+484,Country,category_inconsistency,Switzerland,switzerland
+108,Country,missing_value,United Kingdom,
+265,StockCode,category_inconsistency,21730,21730
+170,InvoiceNo,category_inconsistency,536405,534605
+242,InvoiceNo,category_inconsistency,536422,536422
+344,CustomerID,numerical_anomaly,16899,27079
+455,InvoiceDate,missing_value,2026-01-05 20:56:00,
+192,Quantity,numerical_anomaly,4,-121
+276,Description,category_inconsistency,HOT WATER BOTTLE I AM SO CLEAN,hot water bottle i am so clean
+131,InvoiceDate,missing_value,2026-01-02 20:47:00,
+195,CustomerID,missing_value,13113,
+405,CustomerID,format_violation,12818,$12818
+240,CustomerID,format_violation,15436,$15436
+252,Country,category_inconsistency,United Kingdom,UNITED KINGDOM
+51,InvoiceNo,missing_value,536375,
+12,Quantity,missing_value,12,
+151,Quantity,format_violation,1,$1
+179,InvoiceNo,category_inconsistency,536407,536047
+39,Quantity,missing_value,4,
+146,UnitPrice,logical_violation,7.96,-7.96
+154,Quantity,numerical_anomaly,48,207
+394,Country,missing_value,United Kingdom,
+341,InvoiceDate,missing_value,2026-01-04 22:42:00,
+496,InvoiceDate,missing_value,2026-01-06 08:46:00,
+389,Quantity,logical_violation,24,-24
+19,InvoiceDate,format_violation,2026-01-01 11:53:00,01/01/2026
+320,StockCode,category_inconsistency,84029G,84029
+15,InvoiceNo,missing_value,536368,
+181,CustomerID,logical_violation,15515,-15515
+63,Country,category_inconsistency,United Kingdom,mnited Kingdom
+189,UnitPrice,numerical_anomaly,3.6,-15.21
+438,InvoiceNo,category_inconsistency,536468,356468
+252,InvoiceNo,category_inconsistency,536424,536424
+430,InvoiceNo,category_inconsistency,536466,56466
+355,CustomerID,missing_value,14735,
+200,Description,category_inconsistency,GLASS STAR FROSTED T-LIGHT HOLDER,glass star frosted t-light holder
+475,Quantity,missing_value,48,
+84,InvoiceDate,format_violation,2026-01-02 07:16:00,02/01/2026
+30,InvoiceNo,category_inconsistency,536371,536317
+127,Country,missing_value,United Kingdom,
+277,InvoiceNo,category_inconsistency,536430,536340
+188,Country,category_inconsistency,United Kingdom,United Knigdom
+351,UnitPrice,format_violation,2.45,$2.45
+403,StockCode,category_inconsistency,22748,22
+474,Country,category_inconsistency,United Kingdom,United Kinydom
+470,Quantity,missing_value,48,
+360,Description,category_inconsistency,SET 7 BABUSHKA NESTING BOXES,set 7 babushka nesting boxes
+60,CustomerID,numerical_anomaly,12810,5115
+420,StockCode,missing_value,22752,
+234,StockCode,category_inconsistency,84879,84897
+307,UnitPrice,missing_value,3.39,
+304,UnitPrice,missing_value,2.02,
+44,Description,category_inconsistency,GLASS STAR FROSTED T-LIGHT HOLDER,GLASS STARF ROSTED T-LIGHT HOLDER
+127,StockCode,category_inconsistency,22632,2232
+457,Country,category_inconsistency,United Kingdom,UNITED KINGDOM
+217,UnitPrice,format_violation,2.1,$2.1
+291,Description,category_inconsistency,SET 7 BABUSHKA NESTING BOXES,set 7 babushka nesting boxes
+300,Quantity,missing_value,36,
+152,InvoiceDate,missing_value,2026-01-03 02:55:00,
+6,Quantity,format_violation,36,$36
+340,Description,category_inconsistency,POPPY'S PLAYHOUSE BEDROOM,POPPY'S PLAYOHUSE BEDROOM
+9,StockCode,category_inconsistency,22632,22632
+211,InvoiceNo,missing_value,536416,
+54,CustomerID,format_violation,15729,$15729
+184,Description,category_inconsistency,HAND WARMER RED POLKADOT,HAND WARMER RED POLKADOT
+345,InvoiceNo,missing_value,536445,
+100,Description,category_inconsistency,GLASS STAR FROSTED T-LIGHT HOLDER,GLASS STAR FROSTED T-LIGT HOLDER
+58,StockCode,missing_value,85123A,
+385,InvoiceDate,missing_value,2026-01-05 07:46:00,
+133,InvoiceNo,category_inconsistency,536397,53639e
+488,CustomerID,missing_value,17678,
+19,UnitPrice,missing_value,4.11,
+250,Quantity,format_violation,6,$6
+206,UnitPrice,logical_violation,3.53,-3.53
+6,InvoiceDate,missing_value,2026-01-01 09:59:00,
+168,InvoiceNo,category_inconsistency,536405,53405
+27,InvoiceDate,format_violation,2026-01-01 16:27:00,01/01/2026
+70,InvoiceDate,missing_value,2026-01-02 04:27:00,
+3,Description,category_inconsistency,POPPY'S PLAYHOUSE KITCHEN,POPPY'S PLAYHOUSE KITCHEN
+197,Country,category_inconsistency,United Kingdom,Unitde Kingdom
+251,CustomerID,numerical_anomaly,16770,2664
+26,CustomerID,format_violation,15091,$15091
+257,StockCode,category_inconsistency,22748,22748
+117,StockCode,category_inconsistency,22749,22749
+378,Description,category_inconsistency,POPPY'S PLAYHOUSE BEDROOM,POPPY'S PLAYHOuSE BEDROOM
+323,Description,missing_value,HOT WATER BOTTLE I AM SO CLEAN,
+40,UnitPrice,format_violation,3.46,$3.46
+408,CustomerID,missing_value,12474,
+496,Country,missing_value,United Kingdom,
+208,CustomerID,missing_value,17395,
+103,UnitPrice,logical_violation,2.63,-2.63
+389,InvoiceDate,missing_value,2026-01-05 07:46:00,
+94,InvoiceNo,category_inconsistency,536387,5u6387
+462,CustomerID,missing_value,15263,
+404,UnitPrice,format_violation,3.44,$3.44
+309,InvoiceDate,missing_value,2026-01-04 13:56:00,
+5,InvoiceDate,missing_value,2026-01-01 08:00:00,
+498,Quantity,format_violation,2,$2
+62,UnitPrice,numerical_anomaly,3.78,14.26
+299,CustomerID,numerical_anomaly,16116,26540
+122,InvoiceNo,category_inconsistency,536396,356396
+315,Country,category_inconsistency,United Kingdom,United Kitgdom
+149,InvoiceNo,missing_value,536401,
+101,Description,category_inconsistency,POPPY'S PLAYHOUSE BEDROOM,POPPY'S PLAYHUOSE BEDROOM
+124,Country,category_inconsistency,United Kingdom,United KingdoM
+71,InvoiceNo,category_inconsistency,536383,5g6383
+349,InvoiceNo,missing_value,536446,
+476,InvoiceNo,missing_value,536475,
+253,Country,category_inconsistency,United Kingdom,United Kfngdom
+45,CustomerID,format_violation,14735,$14735
+57,StockCode,category_inconsistency,22633,22633
+32,InvoiceNo,category_inconsistency,536372,36372
+273,Description,category_inconsistency,RED ROCKING HORSE HAND TOWEL,RED ROCKING HORES HAND TOWEL
+283,CustomerID,format_violation,13426,$13426
+184,InvoiceDate,missing_value,2026-01-03 11:01:00,
+72,InvoiceNo,missing_value,536384,
+292,Quantity,logical_violation,2,-2
+267,InvoiceDate,missing_value,2026-01-04 05:06:00,
+285,Description,category_inconsistency,GLASS STAR FROSTED T-LIGHT HOLDER,GLASS STAR FROSTED T-LiGHT HOLDER
+467,InvoiceNo,category_inconsistency,536473,5364b3
+220,InvoiceDate,missing_value,2026-01-03 17:19:00,
+288,InvoiceNo,category_inconsistency,536433,53643
+361,UnitPrice,missing_value,4.2,
+36,Quantity,missing_value,2,
+201,UnitPrice,missing_value,2.18,
+16,CustomerID,format_violation,15263,$15263
+188,CustomerID,missing_value,17955,
+402,UnitPrice,missing_value,2.19,
+85,InvoiceNo,category_inconsistency,536386,536836
+434,StockCode,category_inconsistency,84029G,84029G
+32,Country,category_inconsistency,United Kingdom,United KingdoM
+303,InvoiceDate,format_violation,2026-01-04 13:30:00,04/01/2026
+418,UnitPrice,numerical_anomaly,3.38,-11.17
+280,StockCode,category_inconsistency,22913,a2913
+95,InvoiceDate,format_violation,2026-01-02 10:29:00,02/01/2026
+348,InvoiceNo,category_inconsistency,536446,536446
+85,Description,missing_value,ASSORTED COLOUR BIRD ORNAMENT,
+161,UnitPrice,logical_violation,2.44,-2.44
+273,StockCode,category_inconsistency,22913,22913
+163,UnitPrice,format_violation,4.35,$4.35
+425,InvoiceNo,category_inconsistency,536464,36464
+68,InvoiceNo,category_inconsistency,536381,5363p1
+232,InvoiceDate,missing_value,2026-01-03 20:29:00,
+338,InvoiceDate,missing_value,2026-01-04 20:59:00,
+491,Quantity,logical_violation,2,-2
+216,InvoiceNo,category_inconsistency,536416,563416
+293,StockCode,missing_value,21730,
+104,CustomerID,logical_violation,17570,-17570
+21,Description,category_inconsistency,POPPY'S PLAYHOUSE KITCHEN,POPPY'S PLAYHOUS KITCHEN
+480,CustomerID,missing_value,14029,
+448,InvoiceNo,missing_value,536469,
+193,CustomerID,logical_violation,13113,-13113
+198,InvoiceDate,missing_value,2026-01-03 14:12:00,
+345,Quantity,missing_value,2,
+23,InvoiceDate,missing_value,2026-01-01 13:45:00,
+1,InvoiceDate,format_violation,2026-01-01 08:00:00,01/01/2026
+479,CustomerID,missing_value,14029,
+123,StockCode,category_inconsistency,22632,22632
+453,UnitPrice,logical_violation,1.93,-1.93
+136,Quantity,missing_value,2,
+361,CustomerID,numerical_anomaly,12818,33728
+354,InvoiceDate,missing_value,2026-01-05 00:05:00,
+361,Quantity,missing_value,2,
+279,CustomerID,missing_value,18078,
+390,Quantity,logical_violation,6,-6
+460,InvoiceDate,missing_value,2026-01-05 22:43:00,
+225,UnitPrice,missing_value,2.06,
+164,Quantity,format_violation,3,$3
+369,UnitPrice,numerical_anomaly,4.08,-8.52
+137,InvoiceNo,category_inconsistency,536398,533698
+243,StockCode,category_inconsistency,21730,21730
+129,InvoiceNo,category_inconsistency,536397,533697
+29,CustomerID,logical_violation,15091,-15091
+21,CustomerID,missing_value,15248,
+280,InvoiceNo,category_inconsistency,536431,563431
+320,Country,category_inconsistency,United Kingdom,United Knigdom
+102,Description,category_inconsistency,WHITE METAL LANTERN,WHITE METAL LANTREN
+123,CustomerID,logical_violation,14029,-14029
+239,InvoiceDate,missing_value,2026-01-03 23:13:00,
+139,StockCode,category_inconsistency,84406B,84406B
+172,Description,category_inconsistency,RED WOOLLY HOTTIE WHITE HEART.,RED WOOLLY HOTIE WHITE HEART.
+178,Description,category_inconsistency,HAND WARMER UNION JACK,HAND WARMeR UNION JACK
+51,Description,category_inconsistency,KNITTED UNION FLAG HOT WATER BOTTLE,KNITTED UNION FLAGH OT WATER BOTTLE
+370,Description,category_inconsistency,HOT WATER BOTTLE I AM SO CLEAN,HOT WATER BOTTLE I AM SO CLAEN
+216,InvoiceDate,missing_value,2026-01-03 15:56:00,
+293,InvoiceDate,format_violation,2026-01-04 12:53:00,04/01/2026
+181,Description,category_inconsistency,POPPY'S PLAYHOUSE BEDROOM,PO
+28,Quantity,format_violation,1,$1
+337,InvoiceDate,format_violation,2026-01-04 20:59:00,04/01/2026
+197,InvoiceDate,format_violation,2026-01-03 14:12:00,03/01/2026
+145,StockCode,category_inconsistency,22913,22913
+43,Country,missing_value,United Kingdom,
+174,StockCode,missing_value,22748,
+157,Country,category_inconsistency,United Kingdom,United Kingodm
+154,UnitPrice,missing_value,1.44,
+150,InvoiceNo,category_inconsistency,536401,536401
+272,Description,category_inconsistency,HAND WARMER UNION JACK,HAND WARmER UNION JACK
+308,Description,category_inconsistency,WHITE METAL LANTERN,white metal lantern
+251,Description,category_inconsistency,KNITTED UNION FLAG HOT WATER BOTTLE,KNITTED UNION FLAG HOT WATER BOtTLE
+172,StockCode,category_inconsistency,84029E,84e29E
+8,UnitPrice,format_violation,1.76,$1.76
+449,UnitPrice,numerical_anomaly,3.36,-13.06
+5,UnitPrice,numerical_anomaly,1.83,13.21
+133,InvoiceDate,missing_value,2026-01-02 20:47:00,
+436,UnitPrice,missing_value,2.01,
+22,Country,missing_value,Switzerland,
+176,UnitPrice,logical_violation,2.18,-2.18

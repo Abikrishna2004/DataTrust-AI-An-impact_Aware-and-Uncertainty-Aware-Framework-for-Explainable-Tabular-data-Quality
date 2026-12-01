@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software or its evaluation protocol, please cite it as below."
+title: "Data Trust: Context-Sensitive Data Quality and Uncertainty-Aware Repair Platform"
+authors:
+  - family-names: "Data Trust Research Team"
+    given-names: "Data Trust"
+version: "0.1.0"
+date-released: 2026-11-21
+url: "https://github.com/datatrust/data-trust"
+keywords:
+  - "data quality"
+  - "error detection"
+  - "data repair"
+  - "uncertainty estimation"
+  - "data valuation"
+  - "data trust score"
+license: "TODO"

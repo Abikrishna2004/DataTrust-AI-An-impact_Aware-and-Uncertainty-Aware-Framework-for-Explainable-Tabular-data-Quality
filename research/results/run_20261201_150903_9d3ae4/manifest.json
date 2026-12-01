@@ -1,0 +1,56 @@
+{
+  "run_id": "run_20261201_150903_9d3ae4",
+  "status": "COMPLETED",
+  "start_time": "2026-12-01T15:09:03.447071+00:00",
+  "end_time": "2026-12-01T15:09:03.980357+00:00",
+  "duration_seconds": 0.5333,
+  "config_hash": "aa37ac920cb6d4a4dbcb39df083fb3bf04cdb3499fc693f8b58c27644f9b08a4",
+  "seed": 42,
+  "git_commit": "UNKNOWN",
+  "system_info": {
+    "os": "Windows",
+    "os_release": "10",
+    "machine": "AMD64",
+    "python_executable": "C:\\Users\\ACER\\AppData\\Local\\Programs\\Python\\Python311\\python.exe"
+  },
+  "library_versions": {
+    "python": "3.11.4",
+    "pandas": "2.2.1",
+    "numpy": "1.26.4",
+    "scipy": "1.12.0",
+    "sklearn": "1.4.1.post1",
+    "rapidfuzz": "3.6.1",
+    "sqlalchemy": "2.0.28",
+    "pydantic": "2.6.4",
+    "alembic": "1.13.1",
+    "fastapi": "0.110.0"
+  },
+  "metrics": {
+    "detection_precision": 1.0,
+    "detection_recall": 0.47,
+    "detection_f1": 0.6394557823129251,
+    "detection_fpr": 0.0,
+    "detection_tp": 188,
+    "detection_fp": 0,
+    "detection_fn": 212,
+    "detection_tn": 3600,
+    "ranking_kendall_tau": 0.6231328320802005,
+    "ranking_spearman_rho": 0.827606547540922,
+    "ranking_ndcg@5": 0.7428270185878787,
+    "ranking_top_k_precision@5": 0.0,
+    "ranking_regret@5": 2.770597740944371,
+    "ranking_ndcg@10": 0.74426442728099,
+    "ranking_top_k_precision@10": 0.2,
+    "ranking_regret@10": 5.3296687624195656,
+    "ranking_ndcg@25": 0.7418834209217564,
+    "ranking_top_k_precision@25": 0.36,
+    "ranking_regret@25": 13.77646664830337,
+    "calibration_brier_score": 0.18923720389561516,
+    "calibration_ece": 0.05114804879646942
+  },
+  "artifacts": [
+    "clean_data.csv",
+    "corrupted_data.csv",
+    "error_ground_truth_log.csv"
+  ]
+}
